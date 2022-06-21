@@ -1,3 +1,11 @@
+## Geography of the story
+
+### The desert regions
+
+### The city at the rivers
+
+### The people of the ocean
+
 This is for talking about the main setting of our story!
 
 Stuff happens!
