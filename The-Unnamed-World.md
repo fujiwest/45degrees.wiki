@@ -1,5 +1,3 @@
-[[__toc__]]
-
 ## Geography of the story
 
 ### The desert regions
